@@ -3,6 +3,7 @@ title: "AtCoder ABC487 E - D//v//sible 解説ノート"
 date: 2026-12-06T07:24:00+09:00
 draft: false
 tags: ["AtCoder", "ABC", "整数論", "乗法的位数", "鳩ノ巣原理"]
+math: true
 ---
 
 AtCoder Beginner Contest 487 E問題「D//v//sible」の公式解説について、証明のロジックや式変形の背景を噛み砕いてまとめたメモです。
